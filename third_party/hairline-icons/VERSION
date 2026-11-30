@@ -1,0 +1,3 @@
+upstream: https://github.com/Hairline-UI/hairline-icons
+commit: c4dae8e59218e570d9ca9a0f926ad5416a2de720
+version: 0.1.0

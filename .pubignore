@@ -1,0 +1,9 @@
+# Published package ships only the generated Dart: no SVG sources or tooling.
+third_party/
+tool/
+.github/
+example/build/
+example/.dart_tool/
+.dart_tool/
+build/
+coverage/

@@ -1,0 +1,30 @@
+name: hairline_icons_flutter
+description: >-
+  Hairline Icons for Flutter: 1000 outline and solid icons rendered as vector
+  paths, with optical sizing, theming and an animated active state.
+version: 0.1.0
+repository: https://github.com/LuisRibeiroo/hairline_icons_flutter
+issue_tracker: https://github.com/LuisRibeiroo/hairline_icons_flutter/issues
+topics:
+  - icons
+  - icon
+  - svg
+  - ui
+  - design-system
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.32.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+screenshots:
+  - description: Gallery of Hairline icons in outline and solid variants.
+    path: doc/screenshots/gallery.png

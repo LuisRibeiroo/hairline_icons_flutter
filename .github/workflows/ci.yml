@@ -43,6 +43,7 @@ jobs:
         with:
           flutter-version: 3.32.0
           cache: true
-      - run: flutter pub get
+      # The example app targets current stable (material_ui), so skip resolving it here.
+      - run: flutter pub get --no-example
       - run: flutter analyze lib
       - run: flutter test
